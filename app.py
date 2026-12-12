@@ -3,7 +3,7 @@ students = [100000]
 
 def add_student(name, marks):
     students.append({
-        "name": suman,
+        "name": name,
         "marks": marks
     })
     print("Student added successfully!")
@@ -15,3 +15,4 @@ def view_students():
 
     for student in students:
         print(f"Name: {student['name']}, Marks: {student['marks']}")
+
