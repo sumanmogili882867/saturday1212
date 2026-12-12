@@ -1,5 +1,5 @@
 
-students = []
+students = [100000]
 
 def add_student(name, marks):
     students.append({
