@@ -3,7 +3,7 @@ students = []
 
 def add_student(name, marks):
     students.append({
-        "name": name,
+        "name": suman,
         "marks": marks
     })
     print("Student added successfully!")
